@@ -4440,7 +4440,8 @@
         "cora-scott",
         "theosophy",
         "emerson-transcendentalism",
-        "new-thought"
+        "new-thought",
+        "seneca-falls-convention"
       ],
       "date_pick_note": "Use 1848, the Fox sisters' rappings (same year as Seneca Falls). The fraud exposures are 1880s, not 1850s.",
       "notes_differ": null,
@@ -4464,10 +4465,36 @@
       "why": "Example of women gaining public voices through Spiritualism.",
       "id_answer": "Cora L. V. Scott (1840–1923) was one of the most prominent Spiritualist trance speakers in the United States: traveling mediums who delivered public lectures while supposedly in a trance. Spiritualism began in 1848 and most of its mediums were women, because stereotypes held that women were naturally suited to the role. She matters because she shows the paradox of Spiritualism: it relied on gender norms, yet it gave women like Scott a public platform and advanced feminist movements.",
       "related": [
-        "spiritualism"
+        "spiritualism",
+        "seneca-falls-convention"
       ],
       "date_pick_note": null,
       "notes_differ": null,
+      "verify_note": null,
+      "source": "notes",
+      "verified": true
+    },
+    {
+      "id": "seneca-falls-convention",
+      "term": "Seneca Falls Convention",
+      "type": "event",
+      "unit": 9,
+      "themes": [
+        "social-action",
+        "authority"
+      ],
+      "country": "US",
+      "who_what": "First women's rights convention in the US, organized by Elizabeth Cady Stanton and Lucretia Mott with a circle of Quaker women. Its Declaration of Sentiments, modeled on the Declaration of Independence, demanded the vote and condemned churches for shutting women out of the ministry \"claiming Apostolic authority.\" About 100 people signed, including Frederick Douglass.",
+      "when": "July 19–20, 1848",
+      "where": "Wesleyan Chapel, Seneca Falls, New York",
+      "why": "Religious reformers (above all Quakers) launched organized feminism and challenged clerical authority over women, in the same year and region that produced Spiritualism.",
+      "id_answer": "The Seneca Falls Convention (July 19–20, 1848) in upstate New York was the first women's rights convention in the United States, organized by Elizabeth Cady Stanton and Lucretia Mott with a circle of Quaker women. Its Declaration of Sentiments, modeled on the Declaration of Independence, demanded women's suffrage and attacked churches for barring women from the ministry. About 100 people signed, including Frederick Douglass. It matters because it came the same year and from the same reforming region as Spiritualism, showing how religious dissent gave women a public voice.",
+      "related": [
+        "spiritualism",
+        "cora-scott"
+      ],
+      "date_pick_note": "Use 1848, the convention itself, the same year as the Fox sisters' rappings.",
+      "notes_differ": "The lecture lists Seneca Falls only on the timeline (1848). Everything else on this card comes from outside the notes.",
       "verify_note": null,
       "source": "notes",
       "verified": true
@@ -6697,7 +6724,7 @@
       "label": "Seneca Falls Convention",
       "lane": "US",
       "unit": 9,
-      "term": null,
+      "term": "seneca-falls-convention",
       "from_timeline": true
     },
     {

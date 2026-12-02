@@ -51,6 +51,7 @@ h2 { font-size: 1.3rem; }
 a { color: var(--blue-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+#main:focus { outline: none; }
 button, input, textarea { font: inherit; color: inherit; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .78em; background: var(--wash); padding: .1em .35em; border-radius: 3px; }
 em { font-style: italic; }

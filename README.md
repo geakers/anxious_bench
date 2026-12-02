@@ -2,7 +2,7 @@
 
 Anxious Bench is a static study site for the HIST 211 final (North American religious history, US + Canada). Plain HTML/CSS/JS, no build step, hosted on GitHub Pages.
 
-**Live site:** _added at deploy (step 7)_
+**Live site:** https://geakers.github.io/anxious_bench/
 
 ## How to use
 1. Use the **Focus** tab to narrow everything to the units, themes and country you're studying.

@@ -43,7 +43,7 @@ export default [
   e(1844, null, "Joseph Smith killed", "US", 6, "joseph-smith"),
   e(1845, null, "Southern Baptist Convention", "US", 7, "southern-baptist-convention"),
   e(1848, null, "Fox sisters: birth of Spiritualism", "US", 9, "spiritualism"),
-  e(1848, null, "Seneca Falls Convention", "US", 9, null),
+  e(1848, null, "Seneca Falls Convention", "US", 9, "seneca-falls-convention"),
   e(1854, null, "Know-Nothings in Congress", "US", 8, "know-nothings"),
   e(1864, null, "Syllabus of Errors (Pius IX)", "Both", 8, "syllabus-of-errors"),
   e(1865, null, "First Memorial Day (May 1, Charleston)", "US", 7, "first-memorial-day"),
