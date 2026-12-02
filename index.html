@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anxious Bench</title>
+  <meta name="description" content="Anxious Bench: a study tool for the HIST 211 final on North American religious history, US and Canada.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f2f4f6'/%3E%3Cg fill='none' stroke='%2333404d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 8h18M7 12h18M8 8v10M24 8v10M5 18h22M8 18v7M24 18v7'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-row">
+      <a class="brand" href="#/terms" aria-label="Anxious Bench, home">
+        <svg class="brand-icon" viewBox="0 0 32 26" aria-hidden="true" fill="none" stroke="currentColor"
+             stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 4h22M5 8.5h22"/>
+          <path d="M7 4v11M25 4v11"/>
+          <path d="M3 15h26"/>
+          <path d="M4.5 15l1 2.5h21l1-2.5"/>
+          <path d="M7 17.5V24M25 17.5V24"/>
+        </svg>
+        <span class="brand-name">Anxious Bench</span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#/terms" data-route="terms">Terms</a>
+        <a href="#/focus" data-route="focus">Focus<span class="nav-count" id="focus-count" hidden></span></a>
+        <a href="#/timeline" data-route="timeline">Timeline</a>
+        <a href="#/cards" data-route="cards">Flashcards</a>
+        <a href="#/weak" data-route="weak">Weak list</a>
+        <a href="#/units" data-route="units">Units</a>
+        <a href="#/exam" data-route="exam">Exam</a>
+        <a href="#/essay" data-route="essay">Essay</a>
+        <a href="#/games" data-route="games">Games</a>
+        <a href="#/aid" data-route="aid">Aid sheet</a>
+      </nav>
+      <div class="header-end">
+        <span class="save-status" id="save-status" role="status" aria-live="polite"></span>
+        <a class="backup-link" href="#/backup" data-route="backup">Backup</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="storage-banner" id="storage-banner" role="alert" hidden></div>
+
+  <main id="main" tabindex="-1">
+    <p class="loading">Loading course data…</p>
+  </main>
+
+  <dialog class="card-dialog" id="card-dialog" aria-labelledby="card-dialog-title"></dialog>
+  <dialog class="confirm-dialog" id="confirm-dialog"></dialog>
+
+  <noscript><p class="noscript">Anxious Bench needs JavaScript.</p></noscript>
+</body>
+</html>
