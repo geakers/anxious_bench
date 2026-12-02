@@ -3,6 +3,7 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { makeMatcher, TIERS } from "../js/dive-match.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const file = process.argv[2] ?? join(root, "data", "course.json");
@@ -163,11 +164,45 @@ if (/(didn't|did not) believe in predestination/i.test(text("george-whitefield")
 if (byId["anne-hutchinson"] && !/1637/.test(byId["anne-hutchinson"].when))
   err(`term "anne-hutchinson": when must be 1637`);
 
+// --- the Dive: structure, tiers, and every written alias resolves to its own answer
+const { dive = [] } = data;
+{
+  const course = { ...data, termById: new Map(terms.map((t) => [t.id, t])) };
+  const seen = new Set();
+  for (const pr of dive) {
+    const where = `dive "${pr.id}"`;
+    if (seen.has(pr.id)) err(`${where}: duplicate id`);
+    seen.add(pr.id);
+    if (!pr.text?.trim()) err(`${where}: no text`);
+    if (!/\*[^*]+\*/.test(pr.text)) warn(`${where}: no *condition* marked in the text`);
+    if (pr.answers.length < 5) err(`${where}: only ${pr.answers.length} answers (needs ≥ 5)`);
+    const tiers = new Set(pr.answers.map((a) => a.tier));
+    for (const a of pr.answers) if (!TIERS[a.tier]) err(`${where}: "${a.name}" has bad tier ${a.tier}`);
+    if (!tiers.has(1)) warn(`${where}: no Plankton (tier 1) answer`);
+    if (Math.max(...tiers) < 5) err(`${where}: needs at least one Deep Cut or Leviathan`);
+    for (const a of [...pr.answers, ...pr.wrong]) if (a.term && !termIds.has(a.term)) err(`${where}: term "${a.term}" doesn't resolve`);
+    const check = makeMatcher(pr, course);
+    for (const a of pr.answers) {
+      for (const s of [a.name, ...a.aliases]) {
+        const r = check(s);
+        if (r.status !== "accept" || r.answer !== a) err(`${where}: "${s}" should score "${a.name}" but got ${r.status === "accept" ? `"${r.answer.name}"` : `rejected (${r.reason})`}`);
+      }
+    }
+    for (const w of pr.wrong) {
+      for (const s of [w.name, ...w.aliases].filter(Boolean)) {
+        const r = check(s);
+        if (r.status !== "reject" || !r.reason.endsWith(w.reason)) err(`${where}: wrong answer "${s}" should be rejected with its reason`);
+      }
+    }
+  }
+}
+
 // --- report
 const vFalse = terms.filter((t) => !t.verified).length;
 const rebuilt = terms.filter((t) => t.source === "rebuilt").length;
 console.log(`course.json: ${terms.length} terms, ${events.length} events, ${units.length} units, ${themes.length} themes`);
 console.log(`  terms per unit: ${[...Array(11)].map((_, i) => `${i + 1}:${perUnit.get(i + 1) ?? 0}`).join("  ")}`);
+console.log(`  dive prompts: ${dive.length} · answers: ${dive.reduce((n, p) => n + p.answers.length, 0)}`);
 console.log(`  verified:false ${vFalse} · source:rebuilt ${rebuilt}`);
 const wc = terms.map((t) => words(t.id_answer ?? ""));
 console.log(`  id_answer words: min ${Math.min(...wc)}, max ${Math.max(...wc)}, avg ${Math.round(wc.reduce((a, b) => a + b, 0) / wc.length)}`);

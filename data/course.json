@@ -7198,5 +7198,6378 @@
     "A Protestant majority imposing its will vs. forced Protestant-Catholic compromise",
     "The Social Gospel as outside protest vs. mainstream policy",
     "Gradual US secularization vs. Quebec's sudden one"
+  ],
+  "dive": [
+    {
+      "id": "reformers",
+      "text": "Name a *Protestant reformer* of the *1500s*",
+      "conds": {
+        "types": [
+          "person",
+          "group"
+        ]
+      },
+      "units": [
+        1
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Martin Luther",
+          "tier": 1,
+          "term": "martin-luther",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "John Calvin",
+          "tier": 1,
+          "term": "john-calvin",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Ulrich Zwingli",
+          "tier": 2,
+          "term": "ulrich-zwingli",
+          "aliases": [
+            "huldrych zwingli"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Menno Simons",
+          "tier": 4,
+          "term": "anabaptists",
+          "aliases": [
+            "menno",
+            "simons"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "John Knox",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "William Tyndale",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "Thomas Cranmer",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Philip Melanchthon",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "melancthon"
+          ],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Martin Bucer",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "butzer"
+          ],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Heinrich Bullinger",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Thomas Müntzer",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "thomas muntzer",
+            "muntzer",
+            "thomas munzer"
+          ],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Conrad Grebel",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Balthasar Hubmaier",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Lorenzo Valla",
+          "term": "lorenzo-valla",
+          "aliases": [],
+          "reason": "a Renaissance humanist who died in 1457, before the Reformation"
+        },
+        {
+          "name": "Erasmus",
+          "term": null,
+          "aliases": [
+            "desiderius erasmus"
+          ],
+          "reason": "a humanist who stayed Catholic"
+        },
+        {
+          "name": "Jan Hus",
+          "term": null,
+          "aliases": [
+            "john hus",
+            "hus",
+            "huss"
+          ],
+          "reason": "a forerunner, burned in 1415"
+        },
+        {
+          "name": "John Wycliffe",
+          "term": null,
+          "aliases": [
+            "wycliffe",
+            "wyclif"
+          ],
+          "reason": "a forerunner who died in 1384"
+        },
+        {
+          "name": "Ignatius of Loyola",
+          "term": null,
+          "aliases": [
+            "loyola",
+            "ignatius"
+          ],
+          "reason": "Catholic Reformation: he founded the Jesuits"
+        }
+      ]
+    },
+    {
+      "id": "luther-teachings",
+      "text": "Name a *teaching or practice* that *Martin Luther* held",
+      "conds": {
+        "types": [
+          "concept",
+          "document"
+        ]
+      },
+      "units": [
+        1
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Sola fide / justification",
+          "tier": 1,
+          "term": "sola-fide",
+          "aliases": [
+            "justification by faith",
+            "justification by faith alone",
+            "faith alone",
+            "sola fide"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Sola scriptura",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "scripture alone",
+            "bible alone"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Priesthood of all believers",
+          "tier": 3,
+          "term": "priesthood-of-all-believers",
+          "aliases": [
+            "priesthood of believers"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Bible in German",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "german bible",
+            "translating the bible into german",
+            "bible translation",
+            "vernacular bible"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Two Kingdoms theology",
+          "tier": 4,
+          "term": "two-kingdoms",
+          "aliases": [
+            "two kingdoms",
+            "two kingdom"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Real Presence",
+          "tier": 5,
+          "term": "real-presence",
+          "aliases": [
+            "consubstantiation",
+            "sacramental union"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "German Mass",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "deutsche messe"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Small Catechism",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "catechism",
+            "large catechism"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Hymns sung by the congregation",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "hymns",
+            "congregational singing",
+            "a mighty fortress"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Indulgences",
+          "term": "indulgences",
+          "aliases": [],
+          "reason": "he attacked them in the 95 Theses"
+        },
+        {
+          "name": "TULIP",
+          "term": "tulip",
+          "aliases": [],
+          "reason": "TULIP is Calvinism, set out at Dort in 1618–19"
+        },
+        {
+          "name": "Believer's baptism",
+          "term": null,
+          "aliases": [
+            "adult baptism",
+            "believers baptism"
+          ],
+          "reason": "that's the Anabaptists; Luther kept infant baptism"
+        }
+      ]
+    },
+    {
+      "id": "tulip-points",
+      "text": "Name one of the *five points of TULIP*",
+      "conds": {},
+      "units": [],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Total depravity",
+          "tier": 1,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Limited atonement",
+          "tier": 2,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Irresistible grace",
+          "tier": 3,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Unconditional election",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Perseverance of the saints",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "perseverance",
+            "once saved always saved",
+            "eternal security"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "reformation-causes",
+      "text": "Name a *cause* of the Reformation from lecture",
+      "conds": {},
+      "units": [
+        1
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Indulgences",
+          "tier": 1,
+          "term": "indulgences",
+          "aliases": [
+            "sale of indulgences"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Printing press (Gutenberg)",
+          "tier": 1,
+          "term": "printing-press",
+          "aliases": [
+            "printing",
+            "the printing press",
+            "movable type"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Church corruption",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "corruption",
+            "corrupt church",
+            "corrupt clergy"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "The Renaissance / “Ad fontes”",
+          "tier": 3,
+          "term": "ad-fontes",
+          "aliases": [
+            "renaissance",
+            "humanism",
+            "back to the sources"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Nationalism",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "kings",
+            "rise of nation states"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Literacy",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "rising literacy",
+            "public opinion"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Capitalism",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "money economy",
+            "new middle class",
+            "end of feudalism",
+            "decline of feudalism"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Valla exposing the Donation of Constantine",
+          "tier": 5,
+          "term": "lorenzo-valla",
+          "aliases": [
+            "donation of constantine"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Avignon papacy / Great Schism",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "avignon papacy",
+            "avignon",
+            "great schism",
+            "western schism",
+            "papal schism"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "banished-massachusetts",
+      "text": "Name someone *Puritan Massachusetts* *banished or executed*",
+      "conds": {
+        "types": [
+          "person",
+          "group"
+        ]
+      },
+      "units": [
+        2
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Anne Hutchinson",
+          "tier": 1,
+          "term": "anne-hutchinson",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Roger Williams",
+          "tier": 1,
+          "term": "roger-williams",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Mary Dyer",
+          "tier": 2,
+          "term": "mary-dyer",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Quakers / Inner Light",
+          "tier": 3,
+          "term": "quakers",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "John Wheelwright",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Thomas Morton",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "merrymount"
+          ],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "William Robinson",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Marmaduke Stephenson",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "stevenson",
+            "marmaduke stevenson"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "John Cotton",
+          "term": "john-cotton",
+          "aliases": [],
+          "reason": "Cotton backed Hutchinson at first, then turned on her; he stayed"
+        },
+        {
+          "name": "John Winthrop",
+          "term": "john-winthrop",
+          "aliases": [],
+          "reason": "Winthrop was the governor doing the banishing"
+        }
+      ]
+    },
+    {
+      "id": "puritan-ideas",
+      "text": "Name a *Puritan idea or practice*",
+      "conds": {
+        "types": [
+          "concept"
+        ]
+      },
+      "units": [
+        1,
+        2
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Covenant (Puritan)",
+          "tier": 1,
+          "term": "covenant",
+          "aliases": [
+            "covenant theology",
+            "covenant of grace",
+            "church covenant"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "\"City on a Hill\"",
+          "tier": 1,
+          "term": "city-on-a-hill",
+          "aliases": [
+            "city upon a hill"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Bundling",
+          "tier": 2,
+          "term": "bundling",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Predestination",
+          "tier": 3,
+          "term": "predestination",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Congregationalism",
+          "tier": 3,
+          "term": "congregationalism",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Regeneration / New Birth",
+          "tier": 3,
+          "term": "regeneration",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Assurance / \"deadness of heart\"",
+          "tier": 4,
+          "term": "assurance",
+          "aliases": [
+            "deadness of heart"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Visible saints",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "visible saint"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Conversion narrative",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "conversion relation",
+            "relation of faith",
+            "testimony of conversion"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Halfway Covenant",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "half way covenant",
+            "half-way covenant"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Jeremiad",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Antinomianism",
+          "term": "antinomianism",
+          "aliases": [],
+          "reason": "that's the heresy they charged Hutchinson with"
+        },
+        {
+          "name": "Joint-stock company",
+          "term": "joint-stock-company",
+          "aliases": [],
+          "reason": "a business model, not a religious idea"
+        }
+      ]
+    },
+    {
+      "id": "colonial-new-england",
+      "text": "Name a *person* from *colonial New England* (1620–1760)",
+      "conds": {
+        "types": [
+          "person"
+        ]
+      },
+      "units": [
+        2,
+        3
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "John Winthrop",
+          "tier": 1,
+          "term": "john-winthrop",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Anne Hutchinson",
+          "tier": 1,
+          "term": "anne-hutchinson",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Roger Williams",
+          "tier": 1,
+          "term": "roger-williams",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Cotton Mather",
+          "tier": 2,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a4",
+          "name": "John Cotton",
+          "tier": 3,
+          "term": "john-cotton",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Mary Dyer",
+          "tier": 3,
+          "term": "mary-dyer",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Jonathan Edwards",
+          "tier": 3,
+          "term": "jonathan-edwards",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Increase Mather",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "William Bradford",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "John Eliot",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Thomas Hooker",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Anne Bradstreet",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Tituba",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Metacom",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "king philip",
+            "metacomet"
+          ],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "Squanto",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "tisquantum"
+          ],
+          "person": true
+        },
+        {
+          "key": "a15",
+          "name": "John Wheelwright",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a16",
+          "name": "Samuel Sewall",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a17",
+          "name": "Michael Wigglesworth",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "established-colonies",
+      "text": "Name a *colony or state* that had an *established church*",
+      "conds": {},
+      "units": [],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Massachusetts",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "massachusetts bay",
+            "mass"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Virginia",
+          "tier": 1,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Connecticut",
+          "tier": 3,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Maryland",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "New Hampshire",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "South Carolina",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "North Carolina",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "carolina",
+            "carolinas",
+            "the carolinas"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Plymouth",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "plymouth colony"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Georgia",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "New York",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Vermont",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Rhode Island",
+          "term": null,
+          "aliases": [],
+          "reason": "Roger Williams's colony never had one"
+        },
+        {
+          "name": "Pennsylvania",
+          "term": null,
+          "aliases": [],
+          "reason": "Penn's colony never had one"
+        },
+        {
+          "name": "Delaware",
+          "term": null,
+          "aliases": [],
+          "reason": "no established church"
+        },
+        {
+          "name": "New Jersey",
+          "term": null,
+          "aliases": [],
+          "reason": "no established church"
+        }
+      ]
+    },
+    {
+      "id": "first-awakening-preachers",
+      "text": "Name a *preacher* of the *First Great Awakening*",
+      "conds": {
+        "types": [
+          "person"
+        ],
+        "units": [
+          3
+        ]
+      },
+      "units": [
+        3
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "George Whitefield",
+          "tier": 1,
+          "term": "george-whitefield",
+          "aliases": [
+            "whitfield",
+            "george whitfield"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Jonathan Edwards",
+          "tier": 1,
+          "term": "jonathan-edwards",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "James Davenport",
+          "tier": 2,
+          "term": "james-davenport",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Henry Alline",
+          "tier": 4,
+          "term": "henry-alline",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Gilbert Tennent",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Theodorus Frelinghuysen",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "theodore frelinghuysen",
+            "frelinghuysen"
+          ],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "William Tennent",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Samuel Davies",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Eleazar Wheelock",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "John Wesley",
+          "term": "john-wesley",
+          "aliases": [],
+          "reason": "he led the revival in Britain; he left Georgia in 1737"
+        },
+        {
+          "name": "Cotton Mather",
+          "term": null,
+          "aliases": [
+            "mather"
+          ],
+          "reason": "he died in 1728, before the Awakening"
+        }
+      ]
+    },
+    {
+      "id": "revivals",
+      "text": "Name a *revival or awakening*",
+      "conds": {
+        "types": [
+          "event"
+        ]
+      },
+      "units": [
+        3,
+        5,
+        8,
+        9,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "First Great Awakening",
+          "tier": 1,
+          "term": "first-great-awakening",
+          "aliases": [
+            "great awakening",
+            "1st great awakening"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Second Great Awakening",
+          "tier": 1,
+          "term": "second-great-awakening",
+          "aliases": [
+            "2nd great awakening"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Azusa Street Revival",
+          "tier": 2,
+          "term": "azusa-street",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Cane Ridge camp meeting",
+          "tier": 3,
+          "term": "cane-ridge",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Northampton revival",
+          "tier": 4,
+          "term": "northampton-revival",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Canadian Awakening",
+          "tier": 4,
+          "term": "canadian-awakening",
+          "aliases": [
+            "great awakening in nova scotia"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Billy Graham crusades",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "billy graham crusade",
+            "graham crusade"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Charismatic Renewal",
+          "tier": 5,
+          "term": "charismatic-renewal",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Third Great Awakening",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "3rd great awakening"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Rochester revival",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Communion seasons (\"long communions\")",
+          "tier": 5,
+          "term": "communion-seasons",
+          "aliases": [
+            "communion season",
+            "holy fair",
+            "holy fairs"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Parish missions (Catholic revivals)",
+          "tier": 6,
+          "term": "parish-missions",
+          "aliases": []
+        },
+        {
+          "key": "a12",
+          "name": "Businessmen's Revival (1857–58)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "businessmens revival",
+            "prayer meeting revival",
+            "revival of 1857",
+            "layman's prayer revival"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "Welsh Revival (1904–05)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "welsh revival"
+          ]
+        },
+        {
+          "key": "a14",
+          "name": "Toronto Blessing (1994)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "toronto blessing"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Revival",
+          "term": "revival",
+          "aliases": [],
+          "reason": "that's the general idea; name a particular one"
+        }
+      ]
+    },
+    {
+      "id": "us-religious-freedom-docs",
+      "text": "Name a *document* that protected *religious freedom* in America (before 1800)",
+      "conds": {},
+      "units": [
+        4
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "1st Amendment (religion clauses)",
+          "tier": 1,
+          "term": "first-amendment",
+          "aliases": [
+            "first amendment",
+            "1st amendment",
+            "bill of rights",
+            "establishment clause",
+            "free exercise clause"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Virginia Statute for Religious Freedom",
+          "tier": 2,
+          "term": "virginia-statute",
+          "aliases": [
+            "virginia statute",
+            "statute for religious freedom"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Article VI's ban on religious tests",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "article vi",
+            "article 6",
+            "no religious test clause",
+            "religious test clause"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Memorial and Remonstrance (1785)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "memorial and remonstrance",
+            "madison memorial and remonstrance"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Maryland Toleration Act (1649)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "maryland toleration act",
+            "toleration act",
+            "act concerning religion"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Rhode Island Charter (1663)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "rhode island charter",
+            "lively experiment"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Flushing Remonstrance (1657)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "flushing remonstrance"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Treaty of Tripoli (1797)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "treaty of tripoli"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Northwest Ordinance (1787)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "northwest ordinance"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Danbury letter",
+          "term": null,
+          "aliases": [
+            "danbury baptists letter",
+            "letter to the danbury baptists",
+            "wall of separation"
+          ],
+          "reason": "Jefferson's 1802 letter isn't law, and it's after 1800"
+        },
+        {
+          "name": "Declaration of Independence",
+          "term": null,
+          "aliases": [
+            "declaration"
+          ],
+          "reason": "it says nothing about religious freedom"
+        },
+        {
+          "name": "Quebec Act",
+          "term": "quebec-act",
+          "aliases": [],
+          "reason": "that protected Catholics in Quebec, which was British, not American"
+        }
+      ]
+    },
+    {
+      "id": "canadian-laws",
+      "text": "Name a *Canadian law or founding document*",
+      "conds": {
+        "types": [
+          "document"
+        ],
+        "countries": [
+          "Canada"
+        ]
+      },
+      "units": [
+        4,
+        7
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "British North America Act (1867)",
+          "tier": 1,
+          "term": "confederation",
+          "aliases": [
+            "bna act",
+            "british north america act",
+            "constitution act 1867"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Quebec Act",
+          "tier": 2,
+          "term": "quebec-act",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Constitutional Act (1791)",
+          "tier": 3,
+          "term": "constitutional-act",
+          "aliases": [
+            "constitutional act",
+            "act of 1791"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Charter of Rights and Freedoms (1982)",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "charter of rights and freedoms",
+            "charter of rights",
+            "the charter",
+            "constitution act 1982"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Act of Union (1840)",
+          "tier": 4,
+          "term": "act-of-union",
+          "aliases": [
+            "union act"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Durham Report (1839)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "durham report",
+            "lord durham report",
+            "report on the affairs of british north america"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Bill 101 (1977)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "bill 101",
+            "charter of the french language"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Royal Proclamation of 1763",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "royal proclamation",
+            "proclamation of 1763"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Canadian Multiculturalism Act (1988)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "multiculturalism act"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "War Measures Act",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "canada-church-state",
+      "text": "Name a *law, policy or arrangement* that tied *church and state in Canada*",
+      "conds": {},
+      "units": [
+        4,
+        7,
+        8
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Clergy reserves",
+          "tier": 1,
+          "term": "clergy-reserves",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Quebec Act",
+          "tier": 2,
+          "term": "quebec-act",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Catholic separate schools",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "separate schools",
+            "section 93",
+            "catholic schools"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Constitutional Act (1791)",
+          "tier": 3,
+          "term": "constitutional-act",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Manitoba Schools Question",
+          "tier": 4,
+          "term": "manitoba-schools",
+          "aliases": [
+            "manitoba schools",
+            "laurier greenway compromise"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Residential schools",
+          "tier": 4,
+          "term": "residential-schools",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Tithes guaranteed to the Catholic Church (Quebec Act)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "tithe",
+            "tithes",
+            "tithing"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Jesuits' Estates Act (1888)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "jesuits estates act",
+            "jesuit estates act"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "The 44 rectories (Upper Canada, 1836)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "rectories",
+            "44 rectories",
+            "colborne rectories"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "canadian-rebels",
+      "text": "Name a *Canadian rebel or rebellion*",
+      "conds": {
+        "countries": [
+          "Canada"
+        ]
+      },
+      "units": [
+        4,
+        7,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Louis Riel",
+          "tier": 1,
+          "term": "louis-riel",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "1837 Rebellions (Upper and Lower Canada)",
+          "tier": 2,
+          "term": "rebellions-1837",
+          "aliases": [
+            "1837 rebellion",
+            "rebellions of 1837",
+            "upper canada rebellion",
+            "lower canada rebellion",
+            "patriote rebellion"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "William Lyon Mackenzie",
+          "tier": 3,
+          "term": "william-lyon-mackenzie",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Red River Rebellion",
+          "tier": 3,
+          "term": "red-river-rebellion",
+          "aliases": [
+            "red river resistance"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "North-West Rebellion",
+          "tier": 4,
+          "term": "north-west-rebellion",
+          "aliases": [
+            "northwest rebellion",
+            "north west resistance",
+            "northwest resistance",
+            "1885 rebellion"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "FLQ (Front de libération du Québec)",
+          "tier": 4,
+          "term": "flq",
+          "aliases": [
+            "front de liberation du quebec"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "October Crisis",
+          "tier": 4,
+          "term": "october-crisis",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Louis-Joseph Papineau",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "papineau"
+          ],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Battle of Saint-Denis",
+          "tier": 5,
+          "term": "battle-of-saint-denis",
+          "aliases": [
+            "saint denis",
+            "st denis",
+            "battle of st denis"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "The Patriotes",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "patriotes",
+            "patriots"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Gabriel Dumont",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Wolfred Nelson",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Poundmaker",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "pitikwahanapiwiyin"
+          ],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Big Bear",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "mistahimaskwa"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Henry Alline",
+          "term": "henry-alline",
+          "aliases": [],
+          "reason": "a revivalist; he kept Nova Scotia out of the Revolution"
+        },
+        {
+          "name": "Winnipeg General Strike",
+          "term": "winnipeg-general-strike",
+          "aliases": [],
+          "reason": "a strike, not a rebellion"
+        }
+      ]
+    },
+    {
+      "id": "supreme-court",
+      "text": "Name a *U.S. Supreme Court case* that mattered for *American religion*",
+      "conds": {},
+      "units": [
+        4,
+        6,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Roe v. Wade",
+          "tier": 1,
+          "term": "roe-v-wade",
+          "aliases": [
+            "roe"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Engel v. Vitale",
+          "tier": 2,
+          "term": "engel-schempp",
+          "aliases": [
+            "engel v vitale",
+            "engel",
+            "school prayer case"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Abington v. Schempp",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "abington school district v schempp",
+            "schempp",
+            "abington"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "West Virginia State Board of Education v. Barnette",
+          "tier": 3,
+          "term": "wv-v-barnette",
+          "aliases": [
+            "barnette",
+            "west virginia v barnette",
+            "flag salute case"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Brown v. Board of Education",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "brown v board",
+            "brown"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Torcaso v. Watkins",
+          "tier": 4,
+          "term": "state-religious-tests",
+          "aliases": [
+            "torcaso",
+            "torcaso v watkins"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Bob Jones University v. United States",
+          "tier": 4,
+          "term": "bob-jones-university",
+          "aliases": [
+            "bob jones v united states",
+            "bob jones"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Reynolds v. United States",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "reynolds",
+            "reynolds v us"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Minersville v. Gobitis",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "gobitis",
+            "minersville school district v gobitis"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Everson v. Board of Education",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "everson"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Lemon v. Kurtzman",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "lemon",
+            "lemon test"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Cantwell v. Connecticut",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "cantwell"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Wisconsin v. Yoder",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "yoder"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Scopes Trial",
+          "term": "scopes-trial",
+          "aliases": [],
+          "reason": "a Tennessee trial, never decided by the Supreme Court"
+        },
+        {
+          "name": "Green v. Connally",
+          "term": "green-v-connally",
+          "aliases": [],
+          "reason": "decided by a federal district court (1971), not the Supreme Court"
+        }
+      ]
+    },
+    {
+      "id": "second-awakening-figures",
+      "text": "Name a *figure* of the *Second Great Awakening*",
+      "conds": {
+        "types": [
+          "person"
+        ],
+        "units": [
+          5
+        ]
+      },
+      "units": [
+        5,
+        6
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Charles Finney",
+          "tier": 1,
+          "term": "charles-finney",
+          "aliases": [
+            "charles grandison finney"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Joseph Smith",
+          "tier": 2,
+          "term": "joseph-smith",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Phoebe Palmer",
+          "tier": 3,
+          "term": "phoebe-palmer",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Richard Allen",
+          "tier": 3,
+          "term": "richard-allen",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Francis Asbury",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Nat Turner",
+          "tier": 4,
+          "term": "nat-turner",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Lyman Beecher",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Barton Stone",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "barton w stone"
+          ],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Alexander Campbell",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Peter Cartwright",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Lorenzo Dow",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "James McGready",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "mcgready"
+          ],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Timothy Dwight",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "John Wesley",
+          "term": "john-wesley",
+          "aliases": [],
+          "reason": "he died in England in 1791, before it began"
+        }
+      ]
+    },
+    {
+      "id": "revival-practices",
+      "text": "Name a *revival practice or 'new measure'* from the *Second Great Awakening*",
+      "conds": {},
+      "units": [
+        5
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Camp meeting",
+          "tier": 1,
+          "term": "camp-meeting",
+          "aliases": [
+            "camp meetings"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Anxious bench",
+          "tier": 2,
+          "term": "new-measures",
+          "aliases": [
+            "anxious seat",
+            "mourners bench",
+            "mourner's bench"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Circuit riders",
+          "tier": 3,
+          "term": "circuit-riders",
+          "aliases": [
+            "circuit riding",
+            "circuit rider"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Love feasts",
+          "tier": 4,
+          "term": "love-feasts",
+          "aliases": [
+            "love feast"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Protracted meetings",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "protracted meeting"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Lay exhorters",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "exhorters",
+            "exhorting",
+            "exhortation"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Women praying in public",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "women praying",
+            "women praying aloud",
+            "women praying in mixed meetings",
+            "female prayer"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Cane Ridge camp meeting",
+          "term": "cane-ridge",
+          "aliases": [],
+          "reason": "one camp meeting (1801), not a practice"
+        },
+        {
+          "name": "Sanctification",
+          "term": "sanctification",
+          "aliases": [],
+          "reason": "a doctrine, not a revival technique"
+        }
+      ]
+    },
+    {
+      "id": "methodism",
+      "text": "Name a *person, body or practice* of *Methodism*",
+      "conds": {},
+      "units": [
+        5
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "John Wesley",
+          "tier": 1,
+          "term": "john-wesley",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Circuit riders",
+          "tier": 1,
+          "term": "circuit-riders",
+          "aliases": [
+            "circuit rider"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Charles Wesley",
+          "tier": 2,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "Methodist Episcopal Church",
+          "tier": 3,
+          "term": "methodist-episcopal-church",
+          "aliases": [
+            "methodist episcopal"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Love feasts",
+          "tier": 4,
+          "term": "love-feasts",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Francis Asbury",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "African Methodist Episcopal (AME) Church",
+          "tier": 4,
+          "term": "ame-church",
+          "aliases": [
+            "ame",
+            "african methodist episcopal"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Richard Allen",
+          "tier": 4,
+          "term": "richard-allen",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Second Blessing / Holiness movement",
+          "tier": 5,
+          "term": "second-blessing",
+          "aliases": [
+            "holiness movement",
+            "holiness",
+            "christian perfection",
+            "entire sanctification"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Phoebe Palmer",
+          "tier": 5,
+          "term": "phoebe-palmer",
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Class meetings",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "class meeting"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Aldersgate (1738)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "aldersgate",
+            "heart strangely warmed"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Christmas Conference (1784)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "christmas conference"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "Barbara Heck",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "Philip Embury",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Methodism",
+          "term": "methodism",
+          "aliases": [],
+          "reason": "that's the movement itself; name something in it"
+        }
+      ]
+    },
+    {
+      "id": "black-churches",
+      "text": "Name a *Black church, denomination or religious organization*",
+      "conds": {
+        "types": [
+          "group"
+        ]
+      },
+      "units": [
+        5,
+        9
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "African Methodist Episcopal (AME) Church",
+          "tier": 1,
+          "term": "ame-church",
+          "aliases": [
+            "ame",
+            "african methodist episcopal"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Nation of Islam",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "noi",
+            "black muslims"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "National Baptist Convention",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "national baptists"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Southern Christian Leadership Conference",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "sclc"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "AME Zion Church",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "ame zion",
+            "african methodist episcopal zion"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Church of God in Christ",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "cogic"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Fraternal Council of Negro Churches",
+          "tier": 5,
+          "term": "fraternal-council",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Colored Methodist Episcopal Church",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "cme",
+            "cme church",
+            "christian methodist episcopal"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Abyssinian Baptist Church",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "abyssinian baptist"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Father Divine's Peace Mission",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "peace mission",
+            "international peace mission movement"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Progressive National Baptist Convention",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "pnbc",
+            "progressive national baptists"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Mother Bethel AME Church",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "mother bethel",
+            "bethel church"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Moorish Science Temple",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "moorish science temple of america"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "SNCC",
+          "term": "sncc",
+          "aliases": [],
+          "reason": "a student civil rights group, not a church body"
+        }
+      ]
+    },
+    {
+      "id": "latter-day-saints",
+      "text": "Name a *person, text, place or practice* of the *Latter-day Saints*",
+      "conds": {},
+      "units": [
+        6
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Joseph Smith",
+          "tier": 1,
+          "term": "joseph-smith",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Book of Mormon",
+          "tier": 1,
+          "term": "book-of-mormon",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Brigham Young",
+          "tier": 2,
+          "term": "brigham-young",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Polygamy (plural marriage)",
+          "tier": 3,
+          "term": "lds-polygamy",
+          "aliases": [
+            "polygamy",
+            "plural marriage",
+            "1890 manifesto",
+            "manifesto",
+            "polygyny"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Golden plates",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "gold plates",
+            "plates"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Salt Lake City",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "salt lake",
+            "utah"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "First Vision",
+          "tier": 4,
+          "term": "first-vision",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Priesthood ban on Black men (lifted 1978)",
+          "tier": 4,
+          "term": "lds-priesthood-ban",
+          "aliases": [
+            "priesthood ban",
+            "1978 revelation"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Nauvoo",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Plan of Salvation",
+          "tier": 5,
+          "term": "lds-theology",
+          "aliases": [
+            "plan of salvation",
+            "eternal progression",
+            "exaltation"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Temple endowment / sealing",
+          "tier": 5,
+          "term": "lds-temple-rituals",
+          "aliases": [
+            "endowment",
+            "sealing",
+            "temple endowment",
+            "temple sealing",
+            "temple rituals",
+            "celestial marriage"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Angel Moroni",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "moroni"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Word of Wisdom",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a13",
+          "name": "Baptism for the dead",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "proxy baptism"
+          ]
+        },
+        {
+          "key": "a14",
+          "name": "Doctrine and Covenants",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "d and c"
+          ]
+        },
+        {
+          "key": "a15",
+          "name": "Pearl of Great Price",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a16",
+          "name": "Emma Smith",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a17",
+          "name": "Hill Cumorah",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "cumorah"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "\"The Mormon Octopus\"",
+          "term": "mormon-octopus",
+          "aliases": [],
+          "reason": "an anti-Mormon cartoon, made by their critics"
+        }
+      ]
+    },
+    {
+      "id": "apocalyptic-groups",
+      "text": "Name a *group or movement* that expected the *end of the world* or a coming *millennium*",
+      "conds": {},
+      "units": [
+        6,
+        7
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Millerites",
+          "tier": 1,
+          "term": "william-miller",
+          "aliases": [
+            "millerite",
+            "millerites"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Jehovah's Witnesses",
+          "tier": 2,
+          "term": "jehovahs-witnesses",
+          "aliases": [
+            "jehovah witnesses",
+            "watch tower society",
+            "watchtower"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Seventh-day Adventists / Ellen White",
+          "tier": 3,
+          "term": "seventh-day-adventists",
+          "aliases": [
+            "adventists",
+            "seventh day adventist",
+            "sda"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Dispensationalists",
+          "tier": 3,
+          "term": "dispensationalism",
+          "aliases": [
+            "dispensationalists"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Latter-day Saints (Mormons)",
+          "tier": 4,
+          "term": "mormons",
+          "aliases": [
+            "mormon",
+            "lds",
+            "latter day saints"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Ghost Dance",
+          "tier": 4,
+          "term": "ghost-dance",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Kingdom of Matthias",
+          "tier": 5,
+          "term": "kingdom-of-matthias",
+          "aliases": [
+            "matthias"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Shakers",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "shaker",
+            "united society of believers"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Plymouth Brethren",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "brethren",
+            "darbyites"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Branch Davidians",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "branch davidian",
+            "davidians"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Fifth Monarchists",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "fifth monarchy men",
+            "fifth monarchy"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Heaven's Gate",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "heavens gate"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "end-times-views",
+      "text": "Name a *view of the millennium or the end times*",
+      "conds": {
+        "types": [
+          "concept"
+        ]
+      },
+      "units": [
+        6
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Premillennialism",
+          "tier": 1,
+          "term": "premillennialism",
+          "aliases": [
+            "premillennial",
+            "premil"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Postmillennialism",
+          "tier": 2,
+          "term": "postmillennialism",
+          "aliases": [
+            "postmillennial",
+            "postmil"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Amillennialism",
+          "tier": 3,
+          "term": "amillennialism",
+          "aliases": [
+            "amillennial",
+            "amil"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Dispensationalism / the Rapture",
+          "tier": 4,
+          "term": "dispensationalism",
+          "aliases": [
+            "rapture",
+            "the rapture",
+            "pretribulationism",
+            "pre tribulation rapture"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Preterism",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "preterist"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Historicism",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "historicist premillennialism"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "new-religions",
+      "text": "Name a *new religious movement* founded in *19th-century America*",
+      "conds": {
+        "types": [
+          "group"
+        ]
+      },
+      "units": [
+        6,
+        9
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Latter-day Saints (Mormons)",
+          "tier": 1,
+          "term": "mormons",
+          "aliases": [
+            "mormon",
+            "lds",
+            "latter day saints",
+            "church of jesus christ of latter day saints"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Jehovah's Witnesses",
+          "tier": 2,
+          "term": "jehovahs-witnesses",
+          "aliases": [
+            "jehovah witnesses",
+            "bible students"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Seventh-day Adventists / Ellen White",
+          "tier": 3,
+          "term": "seventh-day-adventists",
+          "aliases": [
+            "adventists",
+            "sda"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Christian Science",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "church of christ scientist",
+            "christian scientists"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Spiritualism",
+          "tier": 4,
+          "term": "spiritualism",
+          "aliases": [
+            "spiritualists"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Theosophy / Helena Blavatsky",
+          "tier": 4,
+          "term": "theosophy",
+          "aliases": [
+            "theosophical society",
+            "theosophists"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "New Thought / Mind Cure",
+          "tier": 5,
+          "term": "new-thought",
+          "aliases": [
+            "mind cure"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Oneida Community",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "oneida"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Disciples of Christ",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "stone campbell movement",
+            "campbellites",
+            "churches of christ"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Kingdom of Matthias",
+          "tier": 6,
+          "term": "kingdom-of-matthias",
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Unity Church",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "unity",
+            "unity school of christianity"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Shakers",
+          "term": null,
+          "aliases": [
+            "shaker"
+          ],
+          "reason": "founded in England (1747); they came to America in 1774"
+        },
+        {
+          "name": "Pentecostalism",
+          "term": "pentecostalism",
+          "aliases": [],
+          "reason": "began in 1901, the 20th century"
+        },
+        {
+          "name": "Nation of Islam",
+          "term": null,
+          "aliases": [
+            "noi"
+          ],
+          "reason": "founded in 1930, the 20th century"
+        }
+      ]
+    },
+    {
+      "id": "slavery-and-scripture",
+      "text": "Name an *American* who argued about *slavery* on *religious grounds*",
+      "conds": {
+        "types": [
+          "person"
+        ]
+      },
+      "units": [
+        5,
+        7
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Frederick Douglass",
+          "tier": 1,
+          "term": "frederick-douglass",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Abraham Lincoln",
+          "tier": 2,
+          "term": "abraham-lincoln",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Harriet Beecher Stowe",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "stowe"
+          ],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "John Brown",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a4",
+          "name": "William Lloyd Garrison",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "garrison"
+          ],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "James Henley Thornwell",
+          "tier": 4,
+          "term": "james-henley-thornwell",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Sojourner Truth",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Nat Turner",
+          "tier": 5,
+          "term": "nat-turner",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Theodore Weld",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Henry Ward Beecher",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Richard Furman",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Robert Lewis Dabney",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "robert dabney"
+          ],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Theodore Parker",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "slavery-splits",
+      "text": "Name a *denomination* that *split* North–South over *slavery*",
+      "conds": {},
+      "units": [
+        2,
+        5
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Methodists",
+          "tier": 1,
+          "term": "methodism",
+          "aliases": [
+            "methodist",
+            "methodist episcopal church south"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Baptists",
+          "tier": 1,
+          "term": "baptists",
+          "aliases": [
+            "baptist",
+            "southern baptist convention",
+            "southern baptists",
+            "sbc"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Presbyterians",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "presbyterian",
+            "presbyterian church"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Episcopalians",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "episcopal church",
+            "episcopalian",
+            "anglicans"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Lutherans",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "lutheran",
+            "general synod"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Catholics",
+          "term": null,
+          "aliases": [
+            "catholic church",
+            "catholic"
+          ],
+          "reason": "the Catholic Church never formally split"
+        },
+        {
+          "name": "Quakers / Inner Light",
+          "term": "quakers",
+          "aliases": [],
+          "reason": "Quakers opposed slavery and didn't split over it"
+        }
+      ]
+    },
+    {
+      "id": "civil-religion",
+      "text": "Name a *ritual, holiday or text* of *American civil religion*",
+      "conds": {},
+      "units": [
+        7
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Memorial Day",
+          "tier": 1,
+          "term": "first-memorial-day",
+          "aliases": [
+            "memorial day",
+            "decoration day"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Fourth of July",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "independence day",
+            "july 4th",
+            "july fourth"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Pledge of Allegiance",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "pledge",
+            "under god"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Thanksgiving",
+          "tier": 3,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "“In God We Trust”",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "in god we trust"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Gettysburg Address",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Lincoln's Second Inaugural",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "second inaugural",
+            "second inaugural address"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Saluting the flag",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "flag salute",
+            "flag"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Lincoln Memorial",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Arlington National Cemetery",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "arlington"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Confederate monuments (Lost Cause)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "confederate monuments",
+            "confederate memorials"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "National Prayer Breakfast",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "prayer breakfast"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "indigenous-religion",
+      "text": "Name a *person, movement or policy* linking *religion and Indigenous peoples*",
+      "conds": {},
+      "units": [
+        7
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Ghost Dance",
+          "tier": 1,
+          "term": "ghost-dance",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Residential schools",
+          "tier": 1,
+          "term": "residential-schools",
+          "aliases": [
+            "residential school",
+            "boarding schools",
+            "indian boarding schools"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Wounded Knee massacre",
+          "tier": 2,
+          "term": "wounded-knee",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Wovoka",
+          "tier": 3,
+          "term": "wovoka",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Carlisle Indian School",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "carlisle"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Louis Riel",
+          "tier": 4,
+          "term": "louis-riel",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Peace Policy (1869)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "peace policy",
+            "grant's peace policy"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Potlatch ban (1885)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "potlatch ban",
+            "potlatch"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Sun Dance ban",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "sun dance"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Handsome Lake",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "longhouse religion",
+            "code of handsome lake"
+          ],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Kateri Tekakwitha",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Tenskwatawa",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "the prophet",
+            "shawnee prophet"
+          ],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Native American Church",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "peyote religion",
+            "peyote"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "anti-catholicism",
+      "text": "Name a *group, book or episode* of *anti-Catholicism*",
+      "conds": {},
+      "units": [
+        7,
+        8
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Know-Nothings",
+          "tier": 1,
+          "term": "know-nothings",
+          "aliases": [
+            "know nothing party",
+            "american party"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Nativism",
+          "tier": 1,
+          "term": "nativism",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Awful Disclosures of Maria Monk",
+          "tier": 2,
+          "term": "maria-monk",
+          "aliases": [
+            "maria monk",
+            "awful disclosures"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Second Ku Klux Klan",
+          "tier": 3,
+          "term": "second-kkk",
+          "aliases": [
+            "kkk",
+            "ku klux klan",
+            "klan"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Orange Order",
+          "tier": 4,
+          "term": "orange-order",
+          "aliases": [
+            "orangemen"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Three waves of anti-Catholicism",
+          "tier": 4,
+          "term": "anti-catholic-waves",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Orange Riot",
+          "tier": 5,
+          "term": "orange-riot",
+          "aliases": [
+            "orange riots"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Immigration quotas (1924)",
+          "tier": 5,
+          "term": "immigration-quotas-1924",
+          "aliases": [
+            "immigration act of 1924",
+            "johnson reed act",
+            "1924 quotas"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Blaine Amendment",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "blaine amendments"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Opposition to Al Smith (1928)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "al smith",
+            "1928 election"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Manitoba Schools Question",
+          "tier": 5,
+          "term": "manitoba-schools",
+          "aliases": []
+        },
+        {
+          "key": "a11",
+          "name": "Burning of the Ursuline convent (1834)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "ursuline convent",
+            "ursuline convent burning",
+            "charlestown convent"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Philadelphia Bible Riots (1844)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "philadelphia bible riots",
+            "philadelphia riots",
+            "bible riots",
+            "philadelphia nativist riots"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "American Protective Association",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "apa"
+          ]
+        },
+        {
+          "key": "a14",
+          "name": "Plea for the West (Lyman Beecher)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "plea for the west"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "catholic-documents",
+      "text": "Name a *papal document or Church council*",
+      "conds": {},
+      "units": [
+        8,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Vatican II",
+          "tier": 1,
+          "term": "vatican-ii",
+          "aliases": [
+            "second vatican council",
+            "vatican 2"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Council of Trent",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "trent"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Humanae Vitae",
+          "tier": 3,
+          "term": "humanae-vitae",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Syllabus of Errors",
+          "tier": 3,
+          "term": "syllabus-of-errors",
+          "aliases": [
+            "syllabus"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Testem Benevolentiae (condemning “Americanism”)",
+          "tier": 4,
+          "term": "americanism",
+          "aliases": [
+            "testem benevolentiae",
+            "americanism"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Vatican I",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "first vatican council",
+            "vatican 1",
+            "papal infallibility"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Rerum Novarum",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Nostra Aetate",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Gaudium et Spes",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Dignitatis Humanae",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Quadragesimo Anno",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a11",
+          "name": "Pascendi",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "pascendi dominici gregis"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Lumen Gentium",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a13",
+          "name": "Sacrosanctum Concilium",
+          "tier": 6,
+          "term": null,
+          "aliases": []
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "american-catholics",
+      "text": "Name an *American Catholic* figure",
+      "conds": {
+        "types": [
+          "person"
+        ]
+      },
+      "units": [
+        10,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Dorothy Day",
+          "tier": 1,
+          "term": "dorothy-day",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "John F. Kennedy",
+          "tier": 1,
+          "term": "jfk-catholic",
+          "aliases": [
+            "jfk",
+            "john f kennedy",
+            "john kennedy",
+            "kennedy"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Father Coughlin",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "charles coughlin"
+          ],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "Al Smith",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a4",
+          "name": "Fulton Sheen",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "bishop sheen",
+            "fulton j sheen"
+          ],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Thomas Merton",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "Peter Maurin",
+          "tier": 4,
+          "term": "peter-maurin",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "John Carroll",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Elizabeth Ann Seton",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "mother seton"
+          ],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Frances Cabrini",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "mother cabrini"
+          ],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "John Courtney Murray",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Cardinal Gibbons",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "james gibbons"
+          ],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Archbishop John Hughes",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "john hughes",
+            "dagger john"
+          ],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Isaac Hecker",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "Katharine Drexel",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "katherine drexel"
+          ],
+          "person": true
+        },
+        {
+          "key": "a15",
+          "name": "Charles Carroll",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "modernity-challenges",
+      "text": "Name an *idea, group or thinker* of the *1800s* that challenged *traditional Christianity*",
+      "conds": {},
+      "units": [
+        9
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Darwin's evolution",
+          "tier": 1,
+          "term": "darwinism",
+          "aliases": [
+            "darwin",
+            "charles darwin",
+            "evolution",
+            "natural selection",
+            "origin of species"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Friedrich Nietzsche",
+          "tier": 2,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a2",
+          "name": "Higher Biblical Criticism / research university",
+          "tier": 3,
+          "term": "higher-criticism",
+          "aliases": [
+            "higher criticism",
+            "biblical criticism"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Ralph Waldo Emerson / Transcendentalism",
+          "tier": 3,
+          "term": "emerson-transcendentalism",
+          "aliases": [
+            "transcendentalism",
+            "transcendentalists",
+            "emerson"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Robert Ingersoll",
+          "tier": 4,
+          "term": "robert-ingersoll",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Spiritualism",
+          "tier": 4,
+          "term": "spiritualism",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Unitarians and Universalists",
+          "tier": 4,
+          "term": "unitarians-universalists",
+          "aliases": [
+            "unitarians",
+            "universalists",
+            "unitarianism",
+            "universalism"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Theosophy / Helena Blavatsky",
+          "tier": 5,
+          "term": "theosophy",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "New Thought / Mind Cure",
+          "tier": 5,
+          "term": "new-thought",
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Charles Lyell",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Thomas Huxley",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "t h huxley"
+          ],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "David Friedrich Strauss",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "strauss",
+            "d f strauss"
+          ],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Julius Wellhausen",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "social-gospel",
+      "text": "Name a *person or group* of the *Social Gospel* or Christian social action",
+      "conds": {
+        "types": [
+          "person",
+          "group"
+        ]
+      },
+      "units": [
+        9,
+        10
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Walter Rauschenbusch",
+          "tier": 1,
+          "term": "walter-rauschenbusch",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Tommy Douglas",
+          "tier": 2,
+          "term": "tommy-douglas",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Dorothy Day",
+          "tier": 3,
+          "term": "dorothy-day",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Catholic Worker movement",
+          "tier": 3,
+          "term": "catholic-worker",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Federal Council of Churches",
+          "tier": 4,
+          "term": "federal-council-of-churches",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "United Church of Canada",
+          "tier": 4,
+          "term": "united-church-of-canada",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Jane Addams",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Salvation Army",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Washington Gladden",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "J. S. Woodsworth",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "james shaver woodsworth",
+            "woodsworth"
+          ],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Charles Sheldon",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "in his steps"
+          ],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "YMCA",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "young mens christian association"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Salem Bland",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Richard Ely",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "Josiah Strong",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Social Gospel",
+          "term": "social-gospel",
+          "aliases": [],
+          "reason": "that's the movement itself; name a person or group in it"
+        }
+      ]
+    },
+    {
+      "id": "fundamentalism",
+      "text": "Name a *person, book or event* of *early fundamentalism* (1900–1930)",
+      "conds": {},
+      "units": [
+        6,
+        9,
+        10
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "William Jennings Bryan",
+          "tier": 1,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a1",
+          "name": "Scopes Trial",
+          "tier": 1,
+          "term": "scopes-trial",
+          "aliases": [
+            "monkey trial",
+            "scopes monkey trial",
+            "scopes"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "The Fundamentals (1910–15)",
+          "tier": 2,
+          "term": "the-fundamentals",
+          "aliases": [
+            "fundamentals",
+            "five fundamentals",
+            "marvi"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Billy Sunday",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a4",
+          "name": "J. Gresham Machen",
+          "tier": 3,
+          "term": "j-gresham-machen",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Scofield Reference Bible",
+          "tier": 4,
+          "term": "scofield-bible",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Christianity and Liberalism (1923)",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "christianity and liberalism"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "J. Frank Norris",
+          "tier": 5,
+          "term": "j-frank-norris",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Bob Jones Sr.",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "bob jones sr",
+            "bob jones senior"
+          ],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Lyman Stewart",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "A. C. Dixon",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "ac dixon",
+            "amzi dixon"
+          ],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "R. A. Torrey",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "ra torrey",
+            "reuben torrey"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Dwight L. Moody",
+          "term": "dwight-moody",
+          "aliases": [],
+          "reason": "a forerunner; he died in 1899"
+        },
+        {
+          "name": "John Nelson Darby",
+          "term": "john-nelson-darby",
+          "aliases": [],
+          "reason": "a forerunner; he died in 1882"
+        },
+        {
+          "name": "Clarence Darrow",
+          "term": null,
+          "aliases": [
+            "darrow"
+          ],
+          "reason": "he defended Scopes against Bryan"
+        }
+      ]
+    },
+    {
+      "id": "pentecostalism",
+      "text": "Name a *person, place or practice* of *Pentecostalism*",
+      "conds": {},
+      "units": [
+        9,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Azusa Street Revival",
+          "tier": 1,
+          "term": "azusa-street",
+          "aliases": [
+            "azusa"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Speaking in tongues",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "tongues",
+            "glossolalia"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "William Seymour",
+          "tier": 2,
+          "term": "william-seymour",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Baptism in the Holy Spirit",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "baptism of the holy spirit",
+            "spirit baptism",
+            "holy spirit baptism"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Charles Parham",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Aimee Semple McPherson",
+          "tier": 3,
+          "term": "aimee-semple-mcpherson",
+          "aliases": []
+        },
+        {
+          "key": "a6",
+          "name": "Assemblies of God",
+          "tier": 4,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Foursquare Church",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "foursquare",
+            "foursquare gospel"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Bethel Bible College, Topeka",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "topeka",
+            "bethel bible college"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Divine healing",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "faith healing",
+            "healing"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Church of God in Christ",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "cogic"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Angelus Temple",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a12",
+          "name": "Charismatic Renewal",
+          "tier": 5,
+          "term": "charismatic-renewal",
+          "aliases": []
+        },
+        {
+          "key": "a13",
+          "name": "Agnes Ozman",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "Bonnie Brae Street",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "bonnie brae"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "women",
+      "text": "Name a *woman* in *North American religious history*",
+      "conds": {
+        "types": [
+          "person"
+        ]
+      },
+      "units": [
+        2,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Anne Hutchinson",
+          "tier": 1,
+          "term": "anne-hutchinson",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Mary Dyer",
+          "tier": 2,
+          "term": "mary-dyer",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Dorothy Day",
+          "tier": 3,
+          "term": "dorothy-day",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "Aimee Semple McPherson",
+          "tier": 3,
+          "term": "aimee-semple-mcpherson",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Phoebe Palmer",
+          "tier": 3,
+          "term": "phoebe-palmer",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Harriet Beecher Stowe",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "Sojourner Truth",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Ellen G. White",
+          "tier": 4,
+          "term": "seventh-day-adventists",
+          "aliases": [
+            "ellen white",
+            "ellen g white",
+            "ellen gould white"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Helena Blavatsky",
+          "tier": 4,
+          "term": "theosophy",
+          "aliases": [
+            "blavatsky",
+            "helena blavatsky",
+            "madame blavatsky"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Mary Baker Eddy",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Elizabeth Cady Stanton",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Cora L. V. Scott",
+          "tier": 5,
+          "term": "cora-scott",
+          "aliases": []
+        },
+        {
+          "key": "a12",
+          "name": "Mary Calderone / SIECUS",
+          "tier": 5,
+          "term": "mary-calderone",
+          "aliases": [
+            "calderone"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "Pearl Buck",
+          "tier": 5,
+          "term": "rethinking-missions",
+          "aliases": [
+            "pearl buck",
+            "pearl s buck"
+          ]
+        },
+        {
+          "key": "a14",
+          "name": "Ann Lee",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "mother ann lee"
+          ],
+          "person": true
+        },
+        {
+          "key": "a15",
+          "name": "Phyllis Schlafly",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a16",
+          "name": "Fannie Lou Hamer",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a17",
+          "name": "Elizabeth Ann Seton",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a18",
+          "name": "Lucretia Mott",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a19",
+          "name": "Jarena Lee",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a20",
+          "name": "Frances Willard",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a21",
+          "name": "Kateri Tekakwitha",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a22",
+          "name": "Marie de l'Incarnation",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "marie of the incarnation"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "post-holocaust",
+      "text": "Name a *Jewish thinker, movement or response* after the *Holocaust*",
+      "conds": {},
+      "units": [
+        10
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Zionism and US Jews",
+          "tier": 1,
+          "term": "zionism",
+          "aliases": [
+            "zionism",
+            "zionists",
+            "state of israel",
+            "israel"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Elie Wiesel",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "wiesel"
+          ],
+          "person": true
+        },
+        {
+          "key": "a2",
+          "name": "Emil Fackenheim / 614th commandment",
+          "tier": 3,
+          "term": "emil-fackenheim",
+          "aliases": [
+            "614th commandment"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Richard Rubenstein / \"death of God\"",
+          "tier": 3,
+          "term": "richard-rubenstein",
+          "aliases": [
+            "death of god"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Holocaust as punishment (ultra-Orthodox view)",
+          "tier": 4,
+          "term": "holocaust-punishment-view",
+          "aliases": [
+            "holocaust as punishment",
+            "punishment for sin"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Reconstructionist Judaism",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "reconstructionism",
+            "reconstructionist"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Abraham Joshua Heschel",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "heschel"
+          ],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Mordecai Kaplan",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Irving Greenberg",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "yitz greenberg"
+          ],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Eliezer Berkovits",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "jewish-branches",
+      "text": "Name a *branch or movement of American Judaism*",
+      "conds": {},
+      "units": [],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Orthodox",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "orthodox judaism"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Reform",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "reform judaism"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Conservative",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "conservative judaism"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Reconstructionist",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "reconstructionist judaism",
+            "reconstructionism"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Hasidic",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "hasidism",
+            "hasidim",
+            "chabad",
+            "lubavitch",
+            "ultra orthodox",
+            "haredi"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Modern Orthodox",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "modern orthodoxy"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Jewish Renewal",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "renewal"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Humanistic Judaism",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "humanistic"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "twentieth-century-voices",
+      "text": "Name a *20th-century theologian or preacher*",
+      "conds": {
+        "types": [
+          "person"
+        ]
+      },
+      "units": [
+        9,
+        10,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Martin Luther King Jr.",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "mlk",
+            "martin luther king",
+            "dr king",
+            "king"
+          ],
+          "person": true
+        },
+        {
+          "key": "a1",
+          "name": "Billy Graham",
+          "tier": 1,
+          "term": "billy-graham",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Dietrich Bonhoeffer",
+          "tier": 2,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "C. S. Lewis",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "cs lewis"
+          ],
+          "person": true
+        },
+        {
+          "key": "a4",
+          "name": "Reinhold Niebuhr",
+          "tier": 3,
+          "term": "reinhold-niebuhr",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Karl Barth",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "Norman Vincent Peale",
+          "tier": 3,
+          "term": "norman-vincent-peale",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Jerry Falwell",
+          "tier": 3,
+          "term": "jerry-falwell",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Paul Tillich",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Francis Schaeffer",
+          "tier": 4,
+          "term": "francis-schaeffer",
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Fulton Sheen",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Walter Rauschenbusch",
+          "tier": 4,
+          "term": "walter-rauschenbusch",
+          "aliases": []
+        },
+        {
+          "key": "a12",
+          "name": "H. Richard Niebuhr",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "richard niebuhr"
+          ],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Harry Emerson Fosdick",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "fosdick"
+          ],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "James Cone",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a15",
+          "name": "Emil Fackenheim / 614th commandment",
+          "tier": 5,
+          "term": "emil-fackenheim",
+          "aliases": []
+        },
+        {
+          "key": "a16",
+          "name": "Richard Rubenstein / \"death of God\"",
+          "tier": 5,
+          "term": "richard-rubenstein",
+          "aliases": []
+        },
+        {
+          "key": "a17",
+          "name": "J. Gresham Machen",
+          "tier": 5,
+          "term": "j-gresham-machen",
+          "aliases": []
+        },
+        {
+          "key": "a18",
+          "name": "Abraham Joshua Heschel",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a19",
+          "name": "Howard Thurman",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "civil-rights",
+      "text": "Name a *person, group or event* of the *civil rights movement*",
+      "conds": {},
+      "units": [
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Martin Luther King Jr.",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "mlk",
+            "martin luther king",
+            "dr king"
+          ],
+          "person": true
+        },
+        {
+          "key": "a1",
+          "name": "Montgomery bus boycott",
+          "tier": 1,
+          "term": "montgomery-bus-boycott",
+          "aliases": [
+            "bus boycott"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Rosa Parks",
+          "tier": 2,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "SNCC",
+          "tier": 3,
+          "term": "sncc",
+          "aliases": [
+            "student nonviolent coordinating committee"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "SCLC",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "southern christian leadership conference"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "March on Washington (1963)",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "march on washington"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Selma marches (1965)",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "selma",
+            "bloody sunday"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Letter from Birmingham Jail",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "birmingham letter",
+            "letter from a birmingham jail"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Malcolm X",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Ralph Abernathy",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "John Lewis",
+          "tier": 4,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Joseph H. Jackson (vs. MLK)",
+          "tier": 5,
+          "term": "mlk-vs-jackson",
+          "aliases": [
+            "joseph h jackson",
+            "joseph jackson",
+            "j h jackson"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Fannie Lou Hamer",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Bayard Rustin",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "Billy Graham's desegregated crusades",
+          "tier": 5,
+          "term": "billy-graham",
+          "aliases": []
+        },
+        {
+          "key": "a15",
+          "name": "Fred Shuttlesworth",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a16",
+          "name": "Ella Baker",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a17",
+          "name": "Diane Nash",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "quebec",
+      "text": "Name a *person, event or law* of *Quebec's Quiet Revolution era* (1960s–70s)",
+      "conds": {},
+      "units": [
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Quiet Revolution",
+          "tier": 1,
+          "term": "quiet-revolution",
+          "aliases": [
+            "revolution tranquille"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "FLQ (Front de libération du Québec)",
+          "tier": 1,
+          "term": "flq",
+          "aliases": [
+            "front de liberation du quebec"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Pierre Trudeau",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "pierre elliott trudeau",
+            "trudeau"
+          ],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "October Crisis",
+          "tier": 3,
+          "term": "october-crisis",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "René Lévesque",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "levesque"
+          ],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Parti Québécois",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "pq",
+            "parti quebecois"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Laïcité",
+          "tier": 4,
+          "term": "laicite",
+          "aliases": [
+            "laicite",
+            "secularism"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Bill 101 (1977)",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "bill 101",
+            "charter of the french language"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Jean Lesage",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "lesage"
+          ],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "War Measures Act",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "Maurice Duplessis",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "duplessis"
+          ],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Pierre Laporte",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "James Cross",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Grande Noirceur",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "great darkness",
+            "la grande noirceur"
+          ]
+        },
+        {
+          "key": "a14",
+          "name": "“Maîtres chez nous”",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "maitres chez nous",
+            "masters in our own house"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "christian-right",
+      "text": "Name a *person, group or event* in the *rise of the Christian Right*",
+      "conds": {},
+      "units": [
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Jerry Falwell",
+          "tier": 1,
+          "term": "jerry-falwell",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Moral Majority",
+          "tier": 1,
+          "term": "moral-majority",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Roe v. Wade",
+          "tier": 2,
+          "term": "roe-v-wade",
+          "aliases": [
+            "roe"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Ronald Reagan",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "reagan"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Southern Strategy / partisan realignment",
+          "tier": 3,
+          "term": "southern-strategy",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Pat Robertson",
+          "tier": 3,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "Francis Schaeffer",
+          "tier": 4,
+          "term": "francis-schaeffer",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Bob Jones University and the IRS",
+          "tier": 4,
+          "term": "bob-jones-university",
+          "aliases": [
+            "bob jones"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Phyllis Schlafly",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "stop era"
+          ],
+          "person": true
+        },
+        {
+          "key": "a9",
+          "name": "Engel v. Vitale / Abington v. Schempp",
+          "tier": 4,
+          "term": "engel-schempp",
+          "aliases": [
+            "school prayer ban",
+            "engel v vitale",
+            "schempp"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Green v. Connally",
+          "tier": 5,
+          "term": "green-v-connally",
+          "aliases": []
+        },
+        {
+          "key": "a11",
+          "name": "Sex-ed fights (Mary Calderone / SIECUS)",
+          "tier": 5,
+          "term": "mary-calderone",
+          "aliases": [
+            "siecus",
+            "sex education"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Equal Rights Amendment fight",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "era",
+            "equal rights amendment"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "Tim LaHaye",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "James Dobson",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "focus on the family"
+          ],
+          "person": true
+        },
+        {
+          "key": "a15",
+          "name": "Paul Weyrich",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a16",
+          "name": "Anita Bryant",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "save our children"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "the-1960s",
+      "text": "Name a *religion-related event* of the *1960s*",
+      "conds": {
+        "types": [
+          "event",
+          "court-case",
+          "document",
+          "group"
+        ]
+      },
+      "units": [
+        4,
+        11
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Vatican II",
+          "tier": 1,
+          "term": "vatican-ii",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "JFK elected, first Catholic president (1960)",
+          "tier": 1,
+          "term": "jfk-catholic",
+          "aliases": [
+            "jfk elected",
+            "kennedy elected",
+            "jfk",
+            "election of 1960"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Assassination of MLK (1968)",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "mlk assassinated",
+            "mlk assassination",
+            "king assassination"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Quiet Revolution",
+          "tier": 3,
+          "term": "quiet-revolution",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "Engel v. Vitale (1962) / Abington v. Schempp (1963)",
+          "tier": 3,
+          "term": "engel-schempp",
+          "aliases": [
+            "engel v vitale",
+            "engel",
+            "school prayer ruling",
+            "schempp",
+            "abington v schempp"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "March on Washington (1963)",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "march on washington"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Humanae Vitae",
+          "tier": 4,
+          "term": "humanae-vitae",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "Letter from Birmingham Jail (1963)",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "letter from birmingham jail",
+            "birmingham letter"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "SNCC founded (1960)",
+          "tier": 4,
+          "term": "sncc",
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Torcaso v. Watkins (1961)",
+          "tier": 4,
+          "term": "state-religious-tests",
+          "aliases": [
+            "torcaso",
+            "torcaso v watkins"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Malcolm X assassinated (1965)",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "malcolm x"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Charismatic Renewal",
+          "tier": 5,
+          "term": "charismatic-renewal",
+          "aliases": [
+            "duquesne weekend"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "PNBC splits from the National Baptists (1961)",
+          "tier": 5,
+          "term": "mlk-vs-jackson",
+          "aliases": [
+            "pnbc",
+            "progressive national baptist convention"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "SIECUS founded (1964)",
+          "tier": 5,
+          "term": "mary-calderone",
+          "aliases": [
+            "siecus"
+          ]
+        },
+        {
+          "key": "a14",
+          "name": "“Is God Dead?” Time cover (1966)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "is god dead",
+            "death of god",
+            "time cover"
+          ]
+        },
+        {
+          "key": "a15",
+          "name": "FLQ bombings begin (1963)",
+          "tier": 5,
+          "term": "flq",
+          "aliases": []
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Bill 101",
+          "term": null,
+          "aliases": [
+            "bill 101"
+          ],
+          "reason": "that's 1977"
+        },
+        {
+          "name": "Roe v. Wade",
+          "term": "roe-v-wade",
+          "aliases": [],
+          "reason": "that's 1973"
+        },
+        {
+          "name": "October Crisis",
+          "term": "october-crisis",
+          "aliases": [],
+          "reason": "that's October 1970"
+        }
+      ]
+    },
+    {
+      "id": "year-1844",
+      "text": "Name a *religion-related event* of *1844*",
+      "conds": {},
+      "units": [
+        6,
+        7
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Great Disappointment",
+          "tier": 1,
+          "term": "great-disappointment",
+          "aliases": [
+            "the great disappointment",
+            "millerite disappointment",
+            "end of the world",
+            "second coming"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Methodists split North–South",
+          "tier": 3,
+          "term": "denominational-splits",
+          "aliases": [
+            "methodist split",
+            "methodists split",
+            "methodist schism"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Joseph Smith killed",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "joseph smith killed",
+            "joseph smith murdered",
+            "death of joseph smith",
+            "carthage jail",
+            "joseph smith lynched"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Philadelphia Bible Riots",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "philadelphia bible riots",
+            "bible riots",
+            "philadelphia riots",
+            "philadelphia nativist riots"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Ellen White's first vision",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "ellen white vision",
+            "ellen whites first vision",
+            "ellen white first vision"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Edson's cornfield vision",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "edson vision",
+            "hiram edson"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "YMCA founded (London)",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "ymca",
+            "ymca founded"
+          ]
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Southern Baptist Convention",
+          "term": "southern-baptist-convention",
+          "aliases": [],
+          "reason": "the Baptist split was 1845"
+        },
+        {
+          "name": "Seneca Falls Convention",
+          "term": "seneca-falls-convention",
+          "aliases": [],
+          "reason": "that's 1848"
+        },
+        {
+          "name": "Spiritualism",
+          "term": "spiritualism",
+          "aliases": [],
+          "reason": "that starts in 1848"
+        }
+      ]
+    },
+    {
+      "id": "new-france",
+      "text": "Name a *person or event* of *New France* (1608–1763)",
+      "conds": {},
+      "units": [
+        4
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Samuel de Champlain",
+          "tier": 1,
+          "term": "champlain-quebec",
+          "aliases": [
+            "champlain",
+            "samuel de champlain",
+            "founding of quebec"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Plains of Abraham",
+          "tier": 1,
+          "term": "plains-of-abraham",
+          "aliases": [
+            "battle of the plains of abraham",
+            "fall of quebec",
+            "conquest"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Jacques Cartier",
+          "tier": 2,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "Wolfe and Montcalm",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "wolfe",
+            "montcalm",
+            "james wolfe",
+            "general wolfe",
+            "general montcalm"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Jean de Brébeuf",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "brebeuf",
+            "jean de brebeuf"
+          ],
+          "person": true
+        },
+        {
+          "key": "a5",
+          "name": "Jesuit missions to the Huron (Wendat)",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "jesuit missions",
+            "huron mission",
+            "jesuits",
+            "sainte marie among the hurons"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Bishop Laval",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "francois de laval",
+            "laval"
+          ],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Frontenac",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "comte de frontenac"
+          ],
+          "person": true
+        },
+        {
+          "key": "a8",
+          "name": "Jesuit Relations",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Marie de l'Incarnation",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "marie of the incarnation"
+          ],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Jeanne Mance",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Kateri Tekakwitha",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Paul de Chomedey de Maisonneuve",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "maisonneuve"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "Quebec Act",
+          "term": "quebec-act",
+          "aliases": [],
+          "reason": "1774, after the British conquest"
+        },
+        {
+          "name": "New France",
+          "term": "new-france",
+          "aliases": [],
+          "reason": "that's the colony itself; name a person or event"
+        }
+      ]
+    },
+    {
+      "id": "canadian-churches",
+      "text": "Name a *church or religious group* important in *Canadian history*",
+      "conds": {},
+      "units": [
+        2,
+        5,
+        8,
+        9
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Catholic Church",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "catholics",
+            "roman catholic",
+            "catholic",
+            "roman catholics"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Church of England (Anglicans)",
+          "tier": 1,
+          "term": "church-of-england",
+          "aliases": [
+            "anglicans",
+            "anglican church",
+            "anglican"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Jesuits",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "jesuit",
+            "society of jesus"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "United Church of Canada",
+          "tier": 3,
+          "term": "united-church-of-canada",
+          "aliases": [
+            "united church"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Methodists",
+          "tier": 3,
+          "term": "methodism",
+          "aliases": [
+            "methodist",
+            "methodists"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Presbyterians",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "presbyterian",
+            "church of scotland"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Baptists",
+          "tier": 4,
+          "term": "baptists",
+          "aliases": [
+            "baptist",
+            "maritime baptists"
+          ]
+        },
+        {
+          "key": "a7",
+          "name": "Orange Order",
+          "tier": 4,
+          "term": "orange-order",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Mennonites",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "mennonite"
+          ]
+        },
+        {
+          "key": "a9",
+          "name": "Ursulines",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "ursuline",
+            "ursuline nuns"
+          ]
+        },
+        {
+          "key": "a10",
+          "name": "Lutherans",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "lutheran"
+          ]
+        },
+        {
+          "key": "a11",
+          "name": "Hutterites",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "hutterite"
+          ]
+        },
+        {
+          "key": "a12",
+          "name": "Doukhobors",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "doukhobor"
+          ]
+        },
+        {
+          "key": "a13",
+          "name": "Sulpicians",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "sulpician",
+            "society of saint sulpice"
+          ]
+        }
+      ],
+      "wrong": []
+    },
+    {
+      "id": "canadian-figures",
+      "text": "Name a *Canadian figure* from religious or political history",
+      "conds": {
+        "types": [
+          "person"
+        ]
+      },
+      "units": [
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "Louis Riel",
+          "tier": 1,
+          "term": "louis-riel",
+          "aliases": []
+        },
+        {
+          "key": "a1",
+          "name": "Tommy Douglas",
+          "tier": 1,
+          "term": "tommy-douglas",
+          "aliases": []
+        },
+        {
+          "key": "a2",
+          "name": "Pierre Trudeau",
+          "tier": 2,
+          "term": null,
+          "aliases": [
+            "pierre elliott trudeau"
+          ],
+          "person": true
+        },
+        {
+          "key": "a3",
+          "name": "Henry Alline",
+          "tier": 3,
+          "term": "henry-alline",
+          "aliases": []
+        },
+        {
+          "key": "a4",
+          "name": "William Lyon Mackenzie",
+          "tier": 3,
+          "term": "william-lyon-mackenzie",
+          "aliases": []
+        },
+        {
+          "key": "a5",
+          "name": "Samuel de Champlain",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "champlain"
+          ],
+          "person": true
+        },
+        {
+          "key": "a6",
+          "name": "René Lévesque",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "levesque"
+          ],
+          "person": true
+        },
+        {
+          "key": "a7",
+          "name": "Aimee Semple McPherson",
+          "tier": 5,
+          "term": "aimee-semple-mcpherson",
+          "aliases": []
+        },
+        {
+          "key": "a8",
+          "name": "Emil Fackenheim / 614th commandment",
+          "tier": 5,
+          "term": "emil-fackenheim",
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "J. S. Woodsworth",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "woodsworth",
+            "james shaver woodsworth"
+          ],
+          "person": true
+        },
+        {
+          "key": "a10",
+          "name": "Louis-Joseph Papineau",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "papineau"
+          ],
+          "person": true
+        },
+        {
+          "key": "a11",
+          "name": "Jean Lesage",
+          "tier": 5,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a12",
+          "name": "Jean de Brébeuf",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "brebeuf"
+          ],
+          "person": true
+        },
+        {
+          "key": "a13",
+          "name": "Egerton Ryerson",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a14",
+          "name": "John Strachan",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "bishop strachan"
+          ],
+          "person": true
+        },
+        {
+          "key": "a15",
+          "name": "Salem Bland",
+          "tier": 6,
+          "term": null,
+          "aliases": [],
+          "person": true
+        },
+        {
+          "key": "a16",
+          "name": "Bishop Laval",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "francois de laval"
+          ],
+          "person": true
+        }
+      ],
+      "wrong": [
+        {
+          "name": "John Calvin",
+          "term": "john-calvin",
+          "aliases": [],
+          "reason": "Calvin is Geneva, 1500s"
+        }
+      ]
+    },
+    {
+      "id": "books-and-sermons",
+      "text": "Name a *book, sermon or text* written by someone *on the course*",
+      "conds": {
+        "types": [
+          "document"
+        ]
+      },
+      "units": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "answers": [
+        {
+          "key": "a0",
+          "name": "95 Theses",
+          "tier": 1,
+          "term": "ninety-five-theses",
+          "aliases": [
+            "95 theses",
+            "ninety five theses"
+          ]
+        },
+        {
+          "key": "a1",
+          "name": "Sinners in the Hands of an Angry God",
+          "tier": 1,
+          "term": null,
+          "aliases": [
+            "sinners in the hands",
+            "sinners in the hands of an angry god"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Book of Mormon",
+          "tier": 2,
+          "term": "book-of-mormon",
+          "aliases": []
+        },
+        {
+          "key": "a3",
+          "name": "A Model of Christian Charity",
+          "tier": 3,
+          "term": "city-on-a-hill",
+          "aliases": [
+            "model of christian charity",
+            "a model of christian charity"
+          ]
+        },
+        {
+          "key": "a4",
+          "name": "Institutes of the Christian Religion",
+          "tier": 3,
+          "term": "institutes",
+          "aliases": [
+            "institutes"
+          ]
+        },
+        {
+          "key": "a5",
+          "name": "Letter from Birmingham Jail",
+          "tier": 3,
+          "term": null,
+          "aliases": [
+            "birmingham letter",
+            "letter from a birmingham jail"
+          ]
+        },
+        {
+          "key": "a6",
+          "name": "Religious Affections",
+          "tier": 4,
+          "term": "religious-affections",
+          "aliases": []
+        },
+        {
+          "key": "a7",
+          "name": "The Power of Positive Thinking",
+          "tier": 4,
+          "term": null,
+          "aliases": [
+            "power of positive thinking"
+          ]
+        },
+        {
+          "key": "a8",
+          "name": "Scofield Reference Bible",
+          "tier": 4,
+          "term": "scofield-bible",
+          "aliases": []
+        },
+        {
+          "key": "a9",
+          "name": "Awful Disclosures of Maria Monk",
+          "tier": 5,
+          "term": "maria-monk",
+          "aliases": []
+        },
+        {
+          "key": "a10",
+          "name": "The Way of Holiness (the \"shorter way\")",
+          "tier": 5,
+          "term": "the-way-of-holiness",
+          "aliases": []
+        },
+        {
+          "key": "a11",
+          "name": "Christianity and the Social Crisis",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a12",
+          "name": "Christianity and Liberalism",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a13",
+          "name": "Moral Man and Immoral Society",
+          "tier": 5,
+          "term": null,
+          "aliases": []
+        },
+        {
+          "key": "a14",
+          "name": "Nature (Emerson, 1836)",
+          "tier": 5,
+          "term": null,
+          "aliases": [
+            "nature"
+          ]
+        },
+        {
+          "key": "a15",
+          "name": "Re-Thinking Missions / Pearl Buck",
+          "tier": 6,
+          "term": "rethinking-missions",
+          "aliases": []
+        },
+        {
+          "key": "a16",
+          "name": "Whatever Happened to the Human Race?",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "whatever happened to the human race"
+          ]
+        },
+        {
+          "key": "a17",
+          "name": "Science and Health",
+          "tier": 6,
+          "term": null,
+          "aliases": [
+            "science and health with key to the scriptures"
+          ]
+        }
+      ],
+      "wrong": []
+    }
   ]
 }

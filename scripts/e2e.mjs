@@ -61,7 +61,7 @@ try {
   // --- terms list + filter
   await go("#/terms");
   await ev(`localStorage.clear()`); await go("#/terms");
-  check("terms list renders 233 rows", (await ev(`return document.querySelectorAll(".term-row").length`)) === 233);
+  check("terms list renders 234 rows", (await ev(`return document.querySelectorAll(".term-row").length`)) === 234);
   check("no focus line when nothing is filtered", await ev(`return !document.querySelector(".focus-line")`));
   check("brand shows Anxious Bench + bench icon", await ev(`return document.querySelector(".brand-name").textContent === "Anxious Bench" && !!document.querySelector(".brand svg")`));
   check("brand sits top-left, icon first", await ev(`const b=document.querySelector(".brand"); const r=b.getBoundingClientRect(); return r.left < 200 && r.top < 30 && b.firstElementChild.tagName.toLowerCase()==="svg"`));
@@ -88,7 +88,7 @@ try {
   check("tab badge shows 21", await ev(`const b=document.querySelector("#focus-count"); return !b.hidden && b.textContent === "21"`));
   await go("#/terms");
   check("terms list follows focus (21 rows)", (await ev(`return document.querySelectorAll(".term-row").length`)) === 21);
-  check("terms page focus line", (await ev(`return document.querySelector(".focus-line").textContent.replace(/\\s+/g," ")`)).includes("21 of 233 terms in focus · Unit 5"));
+  check("terms page focus line", (await ev(`return document.querySelector(".focus-line").textContent.replace(/\\s+/g," ")`)).includes("21 of 234 terms in focus · Unit 5"));
   await go("#/focus");
   await ev(`document.querySelector('[data-unit="5"]').click(); document.querySelector('[data-country="Canada"]').click()`); await sleep(100);
   const caCount = await focusCount();
@@ -98,7 +98,7 @@ try {
   await go("#/units"); await go("#/terms");
   check("filter persists across routes", (await ev(`return document.querySelectorAll(".term-row").length`)) === 1);
   await ev(`document.querySelector("[data-clear-focus]").click()`); await sleep(100);
-  check("Clear (from terms page) resets filter", (await ev(`return document.querySelectorAll(".term-row").length`)) === 233);
+  check("Clear (from terms page) resets filter", (await ev(`return document.querySelectorAll(".term-row").length`)) === 234);
   check("badge hides after clear", await ev(`return document.querySelector("#focus-count").hidden`));
 
   // search
@@ -187,9 +187,7 @@ try {
   await ev(`document.querySelector("[data-close]").click()`); await sleep(100);
   check("star from card shows on timeline without redraw", await ev(`return document.querySelector('[data-ev="e-1837-upper-and-lower-canada-rebellions-saint"]').classList.contains("is-weak") && document.querySelector(".tl-scroll").scrollLeft > 500`));
   await ev(`document.querySelector('[data-era="e3"]').click(); document.querySelector('[data-ev="e-1848-seneca-falls-convention"]').click()`); await sleep(200);
-  check("termless event opens event card", await ev(`return document.querySelector("#card-dialog-title")?.textContent === "Seneca Falls Convention" && !!document.querySelector("[data-weak-event]")`));
-  await ev(`document.querySelector("[data-weak-event]").click()`); await sleep(300);
-  check("event weak toggle persists", (await ev(`return JSON.parse(localStorage.getItem("hist211.progress.v1")).events["e-1848-seneca-falls-convention"]?.weak`)) === true);
+  check("Seneca Falls event opens its term card", await ev(`return document.querySelector("#card-dialog-title")?.textContent === "Seneca Falls Convention" && !!document.querySelector("#card-dialog [data-weak-term]")`));
   await ev(`document.querySelector("[data-close]").click()`);
   await go("#/terms"); await go("#/timeline?event=e-1970-october-crisis-flq"); await sleep(400);
   check("?event= jumps to the event", await ev(`const el=document.querySelector('[data-ev="e-1970-october-crisis-flq"]'); const r=el.getBoundingClientRect(); return el.classList.contains("is-target") && r.left > 0 && r.right < innerWidth`));
@@ -284,19 +282,21 @@ try {
     const m = await import("/js/store.js");
     m.replaceWith(m.emptyProgress());
     m.setTermWeak("anne-hutchinson", true); m.setTermWeak("louis-riel", true);
-    m.toggleUnitWeak(7); m.toggleEventWeak("e-1848-seneca-falls-convention");
+    m.toggleUnitWeak(7);
     m.recordMiss("anne-hutchinson"); m.recordMiss("anne-hutchinson");
     m.recordMiss("richard-allen");
     m.setTermNote("anne-hutchinson", "Trial 1637, not the 1650s");`); await sleep(300);
+  // the note is a quiet save (no re-render), so open the page fresh
+  await go("#/terms"); await go("#/weak");
   const u7terms = course.terms.filter((t) => t.unit === 7).length;
-  check("weak list: starred + unit terms listed", (await ev(`return document.querySelectorAll(".weak-unit .weak-item").length`)) === 1 + u7terms + 1, `${1 + u7terms} terms + 1 event`);
-  check("weak list: summary counts", (await ev(`return document.querySelector(".weak-summary").textContent.replace(/\\s+/g," ")`)).includes("2 starred terms · 1 starred unit · 1 timeline event"));
+  check("weak list: starred + unit terms listed", (await ev(`return document.querySelectorAll(".weak-unit .weak-item").length`)) === 1 + u7terms, `${1 + u7terms} terms`);
+  check("weak list: summary counts", (await ev(`return document.querySelector(".weak-summary").textContent.replace(/\\s+/g," ")`)).includes("2 starred terms · 1 starred unit"));
   check("weak list: miss count + note shown", await ev(`return document.body.textContent.includes("missed 2×") && document.querySelector(".weak-note").textContent.includes("Trial 1637")`));
   check("weak list: whole-unit star row", await ev(`return document.querySelector(".weak-unit-star")?.textContent.includes("Whole unit starred")`));
   check("weak list: missed-not-starred suggestion", await ev(`return [...document.querySelectorAll(".weak-suggest .term-name")].some(e => e.textContent === "Richard Allen")`));
   await shot("24-weak-list");
   await ev(`document.querySelector("[data-include-units]").click()`); await sleep(100);
-  check("toggle off unit terms → 2 terms + event", (await ev(`return document.querySelectorAll(".weak-unit .weak-item").length`)) === 3);
+  check("toggle off unit terms → 2 terms", (await ev(`return document.querySelectorAll(".weak-unit .weak-item").length`)) === 2);
   // Capture clipboard + downloads.
   await ev(`
     window.__clip = null; window.__dl = [];
@@ -321,7 +321,7 @@ try {
   await ev(`document.querySelector('[data-scope="focus"]').click()`); await sleep(100);
   await ev(`document.querySelector('[data-export="anki"]').click()`); await sleep(300);
   dl = await ev(`return window.__dl.at(-1)`);
-  check("Anki for current focus = all 233 cards", dl.name.includes("-focus-") && dl.text.trim().split("\\n").length === 236);
+  check("Anki for current focus = all 234 cards", dl.name.includes("-focus-") && dl.text.trim().split("\\n").length === 237);
   await ev(`document.querySelector('[data-scope="weak"]').click()`); await sleep(100);
   await ev(`document.querySelector('[data-note-toggle="louis-riel"]').click()`); await sleep(100);
   await ev(`const t=document.querySelector('[data-note="louis-riel"]'); t.value="Manitoba Act 1870"; t.dispatchEvent(new Event("input"))`); await sleep(400);
@@ -472,7 +472,7 @@ try {
   await send("Page.addScriptToEvaluateOnNewDocument", { source: `Object.defineProperty(window, "localStorage", { get() { throw new DOMException("blocked", "SecurityError"); } });` });
   await go("#/terms"); await send("Page.reload"); await sleep(1200);
   check("blocked storage shows banner", await ev(`return !document.querySelector("#storage-banner").hidden`));
-  check("app still works without storage", (await ev(`return document.querySelectorAll(".term-row").length`)) === 233);
+  check("app still works without storage", (await ev(`return document.querySelectorAll(".term-row").length`)) === 234);
   await ev(`document.querySelector("[data-star]").click()`); await sleep(400);
   check("save status shows Not saved", (await ev(`return document.querySelector("#save-status").textContent`)) === "Not saved");
   await shot("12-storage-blocked");

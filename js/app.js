@@ -16,6 +16,7 @@ import examView from "./views/exam.js";
 import essayView from "./views/essay.js";
 import gamesView from "./views/games.js";
 import aidView from "./views/aid.js";
+import diveView from "./views/dive.js";
 
 const ROUTES = {
   terms: termsView,
@@ -30,6 +31,7 @@ const ROUTES = {
   essay: essayView,
   games: gamesView,
   aid: aidView,
+  dive: diveView,
 };
 const main = $("#main");
 let current = { name: null, view: null, params: [], query: new URLSearchParams() };
@@ -49,6 +51,7 @@ function route() {
   if (dlg.open) dlg.close();
 
   current = { name, view, params, query };
+  document.body.dataset.view = name; // lets a view restyle the page (the Dive goes full-bleed)
   $$(".site-nav a, .backup-link").forEach((a) => {
     const on = a.dataset.route === name || (name === "term" && a.dataset.route === "terms");
     on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");

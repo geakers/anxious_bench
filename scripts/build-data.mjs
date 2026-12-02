@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { units, themes, essay_prompts, thesis_formula, us_canada_contrasts } from "../data/src/meta.mjs";
 import events from "../data/src/events.mjs";
+import divePrompts from "../data/src/dive.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const unitFiles = Array.from({ length: 11 }, (_, i) => `u${String(i + 1).padStart(2, "0")}.mjs`);
@@ -37,6 +38,30 @@ for (const f of unitFiles) {
   }
 }
 
+// The Dive: resolve answer names from term cards and tag each prompt with
+// the units its answers come from (used by the Focus filter).
+const termById = new Map(terms.map((t) => [t.id, t]));
+const dive = divePrompts.map((pr) => {
+  const resolve = (a) => {
+    const t = a.term ? termById.get(a.term) : null;
+    if (a.term && !t) throw new Error(`dive prompt "${pr.id}": unknown term "${a.term}"`);
+    return { ...a, name: a.name ?? t.term };
+  };
+  const answers = pr.answers.map((a, i) => {
+    const r = resolve(a);
+    return { key: `a${i}`, name: r.name, tier: r.tier, term: r.term, aliases: r.aliases, ...(r.person ? { person: true } : {}) };
+  });
+  const units = [...new Set(answers.filter((a) => a.term).map((a) => termById.get(a.term).unit))].sort((a, b) => a - b);
+  return {
+    id: pr.id,
+    text: pr.text,
+    conds: pr.conds ?? {},
+    units,
+    answers,
+    wrong: (pr.wrong ?? []).map((w) => { resolve(w); return { name: w.name, term: w.term, aliases: w.aliases, reason: w.reason }; }),
+  };
+});
+
 const course = {
   schema_version: 1,
   generated_from: "notes/course_note_sheet.md (edit data/src/*.mjs, then run scripts/build-data.mjs)",
@@ -47,8 +72,9 @@ const course = {
   essay_prompts,
   thesis_formula,
   us_canada_contrasts,
+  dive,
 };
 
 const out = join(root, "data", "course.json");
 writeFileSync(out, JSON.stringify(course, null, 2) + "\n");
-console.log(`Wrote ${out}: ${terms.length} terms, ${course.events.length} events, ${units.length} units.`);
+console.log(`Wrote ${out}: ${terms.length} terms, ${course.events.length} events, ${units.length} units, ${dive.length} dive prompts.`);
