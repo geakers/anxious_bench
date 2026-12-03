@@ -23,13 +23,19 @@ function deckStats(deck) {
   return { due, fresh, confident };
 }
 
+// While unseen cards remain, at least one card in NEW_EVERY is new. Without this,
+// due reviews (back in 3–10 cards) always win and the deck never grows past ~25.
+const NEW_EVERY = 3;
+
 export function nextCard(deck, excludeId) {
   const now = getState().reviews ?? 0;
   const pool = deck.length > 1 ? deck.filter((t) => t.id !== excludeId) : deck;
+  const fresh = pool.filter((t) => !rec(t)?.seen);
+  const pickFresh = () => fresh[Math.floor(Math.random() * fresh.length)];
+  if (fresh.length && now % NEW_EVERY === NEW_EVERY - 1) return pickFresh();
   const due = pool.filter((t) => rec(t)?.seen && (rec(t).due ?? 0) <= now).sort((a, b) => (rec(a).due ?? 0) - (rec(b).due ?? 0));
   if (due.length) return due[0];
-  const fresh = pool.filter((t) => !rec(t)?.seen);
-  if (fresh.length) return fresh[Math.floor(Math.random() * fresh.length)];
+  if (fresh.length) return pickFresh();
   return [...pool].sort((a, b) => (rec(a)?.due ?? 0) - (rec(b)?.due ?? 0))[0];
 }
 
